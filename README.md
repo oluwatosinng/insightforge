@@ -39,7 +39,7 @@ workflow-ai-ops/
 ├── examples/
 └── README.md
 
-````
+```
 
 ---
 
@@ -58,7 +58,7 @@ workflow-ai-ops/
 ```bash
 git clone https://github.com/Oluwatosin-Babatunde/insightforge.git
 cd insightforge
-````
+```
 
 ---
 
@@ -267,4 +267,4 @@ If you use InsightForge, please share feedback:
 Built by **Oluwatosin Babatunde**
 GitHub: `@Oluwatosin-Babatunde`
 
-````
+```
