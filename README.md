@@ -56,7 +56,7 @@ workflow-ai-ops/
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/Oluwatosin-Babatunde/insightforge.git
+git clone https://github.com/oluwatosinng/insightforge.git
 cd insightforge
 ```
 
@@ -265,6 +265,6 @@ If you use InsightForge, please share feedback:
 ## Author
 
 Built by **Oluwatosin Babatunde**
-GitHub: `@Oluwatosin-Babatunde`
+GitHub: `@oluwatosinng`
 
 ```
